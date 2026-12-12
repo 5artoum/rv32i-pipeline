@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 976 470" width="976" height="470" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Five-stage pipeline with a branch predictor, forwarding and a hazard unit</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.5 L10 5 L0 9.5 Z" fill="#9198a1"/></marker>
+<marker id="aarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.5 L10 5 L0 9.5 Z" fill="#4493f8"/></marker>
+</defs>
+<rect width="976" height="470" fill="#0d1117"/>
+<text x="130" y="32" text-anchor="middle" font-size="14.5" font-weight="600" fill="#e6edf3">Fetch</text>
+<text x="338" y="32" text-anchor="middle" font-size="14.5" font-weight="600" fill="#e6edf3">Decode</text>
+<text x="562" y="32" text-anchor="middle" font-size="14.5" font-weight="600" fill="#e6edf3">Execute</text>
+<text x="776" y="32" text-anchor="middle" font-size="14.5" font-weight="600" fill="#e6edf3">Memory</text>
+<text x="910" y="32" text-anchor="middle" font-size="14.5" font-weight="600" fill="#e6edf3">Writeback</text>
+<rect x="240" y="84" width="10" height="212" rx="2" fill="#3d444d" stroke="#768390" stroke-width="1"/>
+<rect x="426" y="84" width="10" height="212" rx="2" fill="#3d444d" stroke="#768390" stroke-width="1"/>
+<rect x="688" y="84" width="10" height="212" rx="2" fill="#3d444d" stroke="#768390" stroke-width="1"/>
+<rect x="854" y="84" width="10" height="212" rx="2" fill="#3d444d" stroke="#768390" stroke-width="1"/>
+<path d="M56 150 L70 162 L70 218 L56 230 Z" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<rect x="84" y="172" width="36" height="36" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="102.0" y="195.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">PC</text>
+<rect x="84" y="104" width="36" height="28" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="102.0" y="123.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">+4</text>
+<rect x="134" y="140" width="96" height="100" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="182.0" y="187.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Instruction</text>
+<text x="182.0" y="203.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">memory</text>
+<rect x="76" y="244" width="140" height="42" rx="3" fill="#0f2547" stroke="#4493f8" stroke-width="1.5"/>
+<text x="146.0" y="262.0" text-anchor="middle" font-size="14" font-weight="600" fill="#79b8ff">Branch predictor</text>
+<text x="146.0" y="277.0" text-anchor="middle" font-size="12" fill="#9198a1">16-entry BTB</text>
+<path d="M70 190 L84 190" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M102 172 L102 132" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M84 118 L38 118 L38 164 L56 164" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M120 190 L134 190" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M230 190 L240 190" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M102 208 L102 244" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M76 265 L46 265 L46 216 L56 216" fill="none" stroke="#4493f8" stroke-width="1.5" marker-end="url(#aarr)"/>
+<path d="M644 96 L644 62 L22 62 L22 304 L170 304 L170 286" fill="none" stroke="#4493f8" stroke-width="1.5" marker-end="url(#aarr)"/>
+<path d="M30 62 L30 190 L56 190" fill="none" stroke="#4493f8" stroke-width="1.5" marker-end="url(#aarr)"/>
+<circle cx="30" cy="62" r="2.8" fill="#4493f8"/>
+<text x="36" y="82" text-anchor="start" font-size="12.5" font-weight="400" fill="#9198a1">redirect</text>
+<text x="32" y="320" text-anchor="start" font-size="12.5" font-weight="400" fill="#9198a1">update</text>
+<text x="342" y="55" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9198a1">branch outcome and target</text>
+<rect x="278" y="101" width="118" height="34" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="337.0" y="123.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Decoder</text>
+<rect x="278" y="142" width="118" height="32" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="337.0" y="163.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Imm. extend</text>
+<rect x="278" y="188" width="118" height="102" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="337.0" y="244.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Register file</text>
+<path d="M250 190 L264 190" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<path d="M264 118 L264 240" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<path d="M264 118 L278 118" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M264 158 L278 158" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M264 240 L278 240" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<circle cx="264" cy="190" r="2.8" fill="#9198a1"/>
+<circle cx="264" cy="158" r="2.8" fill="#9198a1"/>
+<path d="M396 118 L426 118" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M396 158 L426 158" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M396 240 L426 240" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="444" y="206" width="56" height="68" rx="3" fill="#0f2547" stroke="#4493f8" stroke-width="1.5"/>
+<text x="472.0" y="245.0" text-anchor="middle" font-size="14" font-weight="600" fill="#79b8ff">Fwd</text>
+<rect x="522" y="186" width="72" height="56" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="558.0" y="211.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">ALU</text>
+<text x="558.0" y="226.0" text-anchor="middle" font-size="12" fill="#9198a1">+ shifter</text>
+<rect x="522" y="252" width="72" height="40" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="558.0" y="269.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">MCycle</text>
+<text x="558.0" y="284.0" text-anchor="middle" font-size="12" fill="#9198a1">mul / div</text>
+<rect x="608" y="96" width="72" height="44" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="644.0" y="115.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Branch</text>
+<text x="644.0" y="131.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">check</text>
+<path d="M660 200 L672 212 L672 274 L660 286 Z" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<path d="M436 118 L608 118" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M436 158 L558 158 L558 186" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="478" y="152" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9198a1">imm</text>
+<path d="M436 240 L444 240" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M500 240 L510 240" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<path d="M510 214 L510 270" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<path d="M510 214 L522 214" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M510 270 L522 270" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<circle cx="510" cy="240" r="2.8" fill="#9198a1"/>
+<path d="M594 214 L660 214" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M594 272 L660 272" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M626 214 L626 140" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<circle cx="626" cy="214" r="2.8" fill="#9198a1"/>
+<path d="M672 243 L688 243" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="728" y="190" width="106" height="100" rx="3" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<text x="781.0" y="237.0" text-anchor="middle" font-size="14" font-weight="600" fill="#e6edf3">Data memory</text>
+<text x="781.0" y="252.0" text-anchor="middle" font-size="12" fill="#9198a1">and I/O</text>
+<path d="M698 243 L728 243" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M708 243 L708 150 L854 150" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<circle cx="708" cy="243" r="2.8" fill="#9198a1"/>
+<text x="781" y="144" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9198a1">result</text>
+<path d="M834 243 L854 243" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M882 134 L896 146 L896 247 L882 259 Z" fill="#161b22" stroke="#c9d1d9" stroke-width="1.2"/>
+<path d="M864 150 L882 150" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M864 243 L882 243" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M896 196 L924 196 L924 340 L337 340 L337 290" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="636" y="357" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9198a1">write back</text>
+<path d="M718 243 L718 318 L488 318 L488 274" fill="none" stroke="#4493f8" stroke-width="1.5" marker-end="url(#aarr)"/>
+<circle cx="718" cy="243" r="2.8" fill="#4493f8"/>
+<text x="603" y="312" text-anchor="middle" font-size="12.5" font-weight="400" fill="#9198a1">forward from Memory</text>
+<path d="M456 340 L456 274" fill="none" stroke="#4493f8" stroke-width="1.5" marker-end="url(#aarr)"/>
+<circle cx="456" cy="340" r="2.8" fill="#4493f8"/>
+<rect x="276" y="372" width="470" height="44" rx="3" fill="#0f2547" stroke="#4493f8" stroke-width="1.5"/>
+<text x="511.0" y="391.0" text-anchor="middle" font-size="14" font-weight="600" fill="#79b8ff">Hazard unit</text>
+<text x="511.0" y="406.0" text-anchor="middle" font-size="12" fill="#9198a1">forward · stall on load-use or busy MCycle · flush on mispredict</text>
+<path d="M276 394 L245 394 L245 296" fill="none" stroke="#4493f8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#aarr)"/>
+<path d="M431 372 L431 296" fill="none" stroke="#4493f8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#aarr)"/>
+<path d="M472 372 L472 274" fill="none" stroke="#4493f8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#aarr)"/>
+<text x="252" y="362" text-anchor="start" font-size="12.5" font-weight="400" fill="#9198a1">stall, flush</text>
+<rect x="24" y="437" width="10" height="16" rx="2" fill="#3d444d" stroke="#768390"/>
+<text x="42" y="450" text-anchor="start" font-size="12.5" font-weight="400" fill="#9198a1">Pipeline register</text>
+<path d="M184 446 L214 446" fill="none" stroke="#4493f8" stroke-width="1.5"/>
+<text x="222" y="450" text-anchor="start" font-size="12.5" font-weight="400" fill="#9198a1">Forwarding, hazard handling and branch prediction</text>
+<path d="M556 446 L586 446" fill="none" stroke="#4493f8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="594" y="450" text-anchor="start" font-size="12.5" font-weight="400" fill="#9198a1">Control from the hazard unit</text>
+</svg>
