@@ -4,6 +4,12 @@ A 5-stage pipelined RISC-V processor in Verilog, running on a Digilent Nexys 4 (
 
 Team project for CG3207 at the National University of Singapore.
 
+
+
+https://github.com/user-attachments/assets/e505cfe2-7e82-4735-87ba-b5aeb0a5366b
+
+
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/pipeline-dark.svg">
